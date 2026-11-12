@@ -1,0 +1,8 @@
+*.pem
+*.env
+node_modules/
+.terraform/
+*.tfstate*
+Kubernetes-Manifests-file/Database/secrets.yaml
+Kubernetes-Manifests-file/Database/secrets.yaml
+*.swp
